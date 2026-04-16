@@ -1,0 +1,22 @@
+{
+  "guild_id": "YOUR_GUILD_ID",
+  "channel_id": "YOUR_CHANNEL_ID",
+  "working_hours": {
+    "start_hour": 9,
+    "end_hour": 18,
+    "timezone": "America/New_York"
+  },
+  "block_duration_minutes": 15,
+  "missed_block_grace_minutes": 5,
+  "poll_interval_seconds": 30,
+  "team_members": [
+    {
+      "id": "DISCORD_USER_ID_1",
+      "name": "Kaua"
+    },
+    {
+      "id": "DISCORD_USER_ID_2",
+      "name": "TeamMember2"
+    }
+  ]
+}
